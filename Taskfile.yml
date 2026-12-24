@@ -1,0 +1,7 @@
+version: '3'
+
+tasks:
+  research:
+    desc: Reproduce the SHFE feasibility and closure study
+    cmds:
+      - uv run --no-project study.py
